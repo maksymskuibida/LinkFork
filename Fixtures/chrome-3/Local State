@@ -1,0 +1,23 @@
+{
+  "profile": {
+    "info_cache": {
+      "Profile 2": {
+        "name": "Carol"
+      },
+      "Default": {
+        "name": "Ada",
+        "profile_highlight_color": -14575885
+      },
+      "Profile 1": {
+        "name": "bob",
+        "profile_color_seed": -2818048,
+        "gaia_picture_file_name": "Google Profile Picture.png"
+      }
+    },
+    "profiles_order": [
+      "Profile 1",
+      "Profile 2",
+      "Default"
+    ]
+  }
+}

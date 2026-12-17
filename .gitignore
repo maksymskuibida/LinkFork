@@ -1,0 +1,6 @@
+.bf/
+.DS_Store
+build/
+.build/
+*.xcuserstate
+DerivedData/

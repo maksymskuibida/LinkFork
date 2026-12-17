@@ -1,0 +1,50 @@
+{
+  "profile": {
+    "info_cache": {
+      "Default": {
+        "name": "Ada",
+        "profile_highlight_color": -16777216
+      },
+      "Profile 1": {
+        "name": "bob",
+        "profile_highlight_color": -15395563
+      },
+      "Profile 2": {
+        "name": "Carol"
+      },
+      "Profile 3": {
+        "name": "Dave",
+        "profile_highlight_color": -12632257
+      },
+      "Profile 4": {
+        "name": "Erin",
+        "profile_highlight_color": -11250604
+      },
+      "Profile 5": {
+        "name": "frank"
+      },
+      "Profile 6": {
+        "name": "Grace",
+        "profile_highlight_color": -8487298
+      },
+      "Profile 7": {
+        "name": "Heidi",
+        "profile_highlight_color": -7105645
+      },
+      "Profile 8": {
+        "name": "Ivan"
+      },
+      "Profile 9": {
+        "name": "judy",
+        "profile_highlight_color": -4342339
+      },
+      "Profile 10": {
+        "name": "Karl",
+        "profile_highlight_color": -2960686
+      },
+      "Profile 11": {
+        "name": "Liam"
+      }
+    }
+  }
+}

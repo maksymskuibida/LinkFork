@@ -1,0 +1,93 @@
+/* Picker panel (S-1) */
+"picker.a11y.header" = "Link to %@";
+"picker.a11y.profile_row" = "%@";
+"picker.a11y.profile_row_numbered" = "%@, key %d";
+"picker.a11y.open_in_chrome_row" = "Open in Chrome";
+"picker.a11y.incognito_row" = "Open in an incognito window";
+"picker.a11y.copy_link_row" = "Copy link";
+"picker.message.chrome_not_found" = "Google Chrome was not found.";
+"picker.message.profiles_unreadable" = "Chrome's profiles could not be read.";
+"picker.message.no_profiles" = "No Chrome profiles were found.";
+"picker.message.rules_broken" = "The rules file has an error at line %d, column %d.";
+"picker.message.rule_profile_missing" = "The rule for %@ names the profile %@, which does not exist.";
+"picker.message.rule_profile_ambiguous" = "The rule for %@ names the profile %@, which several profiles share.";
+"picker.row.open_in_chrome" = "Open in Chrome";
+"picker.row.incognito" = "Incognito";
+"picker.row.copy_link" = "Copy link";
+"picker.shortcut.incognito" = "⇧⌘N";
+"picker.shortcut.copy_link" = "⌘C";
+"picker.queue.waiting" = "%d more waiting";
+
+/* Status item (S-2) */
+"status.a11y.icon" = "LinkFork";
+"status.menu.rules_error" = "The rules file has an error";
+"status.menu.rules_error_detail" = "Line %d, column %d";
+"status.menu.open_rules" = "Open rules file…";
+"status.menu.show_rules_in_finder" = "Show rules file in Finder";
+"status.menu.quit" = "Quit";
+"status.alert.rules_create_failed_title" = "The rules file could not be created";
+"status.alert.rules_create_failed_message" = "Nothing could be written at %@.";
+"status.alert.ok" = "OK";
+
+/* Picker additions (A-4, S-1) */
+"picker.message.profiles_denied" = "macOS blocked access to the Chrome profiles. Privacy & Security, Full Disk Access allows it.";
+"picker.row.grant_access" = "Grant access…";
+"picker.row.save_rule" = "Save rule…";
+"picker.shortcut.save_rule" = "⌘S";
+"picker.a11y.grant_access_row" = "Grant access to the Chrome profiles";
+"picker.a11y.save_rule_row" = "Save a rule for this link";
+
+/* Status item additions (A-4, S-2) */
+"status.menu.make_default" = "Make default browser";
+"status.menu.is_default" = "Default browser";
+"status.menu.welcome" = "Welcome…";
+"status.alert.default_failed_title" = "LinkFork could not be made the default browser";
+"status.alert.default_failed_message" = "macOS reported an error. You can choose the default web browser in System Settings, Desktop & Dock.";
+"status.alert.open_desktop_settings" = "Open Desktop & Dock Settings";
+
+/* Save-rule window (A-4, S-3) */
+"save.title" = "Save a rule";
+"save.a11y.title" = "Save a rule for %@";
+"save.section.match" = "Match";
+"save.scope.exact_path" = "This page only";
+"save.scope.path_prefix" = "Every page under %@";
+"save.scope.host" = "Every page on %@";
+"save.scope.subdomains" = "%@ and all its subdomains";
+"save.a11y.option" = "Option %d, %@, %@";
+"save.profile_label" = "Open in";
+"save.a11y.profile" = "Profile, %@";
+"save.error.file_broken" = "The rules file has an error at line %d, column %d. Fix it before saving a rule.";
+"save.error.write_failed" = "The rule could not be saved.";
+"save.error.too_large" = "The rules file is too large to add a rule.";
+"save.error.not_confirmed" = "The rule was written but could not be confirmed. Check the rules file.";
+"save.button.cancel" = "Cancel";
+"save.button.save" = "Save and Open";
+
+/* Welcome window (A-4, S-4) */
+"welcome.title" = "Welcome to LinkFork";
+"welcome.subtitle" = "Four short steps to get every link to the right Chrome profile.";
+"welcome.a11y.icon" = "LinkFork app icon";
+"welcome.a11y.step" = "Step %d, %@, %@";
+"welcome.a11y.step_numbered" = "Step %d, %@";
+"welcome.step.default.title" = "Default browser";
+"welcome.step.default.body" = "Make LinkFork the default browser so links from other apps open it first. macOS asks you to confirm.";
+"welcome.step.default.done" = "LinkFork is the default browser.";
+"welcome.step.picker.title" = "Using the picker";
+"welcome.step.picker.body" = "A link brings up the picker by the pointer. Number keys, the arrow keys, Return and Esc drive it. ⇧⌘N opens a link privately and ⌘C copies it.";
+"welcome.step.access.title" = "Profile access";
+"welcome.step.access.body" = "LinkFork reads the list of your Chrome profiles so it can show them in the picker.";
+"welcome.step.access.checking" = "Checking…";
+"welcome.step.access.ok" = "Profiles found: %d";
+"welcome.step.access.denied" = "macOS blocked access to the Chrome profiles. Allow it in Privacy & Security, Full Disk Access.";
+"welcome.step.access.unreadable" = "The Chrome profiles could not be read.";
+"welcome.step.access.no_chrome" = "Google Chrome was not found.";
+"welcome.step.rules.title" = "Rules";
+"welcome.step.rules.body" = "A rule sends a site, or part of it, to one profile with no picker. Press ⌘S in the picker to save a rule for the link, or edit the rules file by hand.";
+"welcome.button.make_default" = "Make default browser";
+"welcome.button.open_privacy" = "Open Privacy Settings";
+"welcome.button.check_again" = "Check again";
+"welcome.button.open_rules" = "Open rules file";
+"welcome.button.done" = "Done";
+
+/* Resolve mode (C-14) */
+"rules.error.catch_all" = "Line %d, column %d: a rule for every link is written \"match\": \"**\", with no path.";

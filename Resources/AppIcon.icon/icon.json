@@ -1,0 +1,117 @@
+{
+  "fill-specializations": [
+    {
+      "value": {
+        "automatic-gradient": "srgb:0.90196,0.90196,0.91765,1.00000"
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "automatic-gradient": "srgb:0.16471,0.16471,0.18431,1.00000"
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "Chosen row",
+      "layers": [
+        {
+          "name": "Marks",
+          "image-name": "chosen-marks.svg"
+        },
+        {
+          "name": "Pill",
+          "image-name": "chosen-pill.svg"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Other rows",
+      "layers": [
+        {
+          "name": "Faces",
+          "image-name": "row-faces.svg",
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "automatic-gradient": "srgb:0.83137,0.83137,0.84706,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Discs",
+          "image-name": "row-discs.svg",
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "automatic-gradient": "srgb:0.36078,0.36078,0.38824,1.00000"
+              }
+            }
+          ]
+        },
+        {
+          "name": "Bars",
+          "image-name": "row-bars.svg",
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "automatic-gradient": "srgb:0.30588,0.30588,0.33333,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.2
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Panel",
+      "layers": [
+        {
+          "name": "Panel",
+          "image-name": "panel.svg",
+          "fill-specializations": [
+            {
+              "appearance": "dark",
+              "value": {
+                "automatic-gradient": "srgb:0.18039,0.18039,0.20000,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.2
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": [
+      "macOS"
+    ]
+  }
+}
