@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Checks README.md: the five sections in order, no download link, example domains only,
+# Checks README.md: the six sections in order, no download link, example domains only,
 # and that the Rules example, saved as rules.json, is read by the resolve mode with no error.
 #   check-readme.sh [--build]   (with --build, runs scripts/build-app.sh first)
 set -uo pipefail
@@ -21,7 +21,7 @@ fi
 
 # 1. The five sections, in order.
 got="$(grep '^## ' "$readme" | tr '\n' '|')"
-want="## Build|## Install|## First open|## Default browser|## Rules|"
+want="## Build|## Install|## First open|## Default browser|## Rules|## License|"
 [ "$got" = "$want" ] || fail "sections: want '$want', found '$got'"
 
 # 2. Build and First open name the script and hold no download link.

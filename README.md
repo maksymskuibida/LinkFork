@@ -105,3 +105,7 @@ LinkFork.app/Contents/MacOS/LinkFork --resolve https://code.example/team/repo/pu
 ```
 
 A line starting with `rule` names the match and the profile directory the link would open in, such as `rule code.example/team/* Profile 1`. A line starting with `picker` means the picker would show; `rules-broken` followed by a line and column means the file has an error.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
